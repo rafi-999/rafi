@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#060608">
+  <title>Rafi — Video-Edits · Raphael Schmid</title>
+  <meta name="description" content="Die neuesten Video-Edits von Rafi auf YouTube und TikTok. Musik, Filmszenen und Autos, geschnitten von Raphael Schmid aus Graubünden.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rafi — Raphael Schmid">
+  <meta property="og:description" content="Meine neuesten Video-Edits auf YouTube und TikTok.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/rafi-999/rafi/main/assets/cover.jpg">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preload" as="image" href="assets/start-0.webp">
+  <link rel="preload" as="font" href="assets/Inter_400Regular.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/Caveat_700Bold.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="edits.css">
+  <script src="main.js" type="module"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="rs-ink-alpha" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="0 0 0 0 1
+                                          0 0 0 0 1
+                                          0 0 0 0 1
+                                          .213 .715 .072 0 0"/>
+      </filter>
+    </defs>
+    <symbol id="youtube" viewBox="0 0 24 24"><path d="M23.5 6.3a3.1 3.1 0 0 0-2.15-2.17C19.45 3.6 12 3.6 12 3.6s-7.46 0-9.35.53A3.1 3.1 0 0 0 .5 6.3 34 34 0 0 0 0 12a34 34 0 0 0 .5 5.7 3.1 3.1 0 0 0 2.15 2.17c1.89.53 9.35.53 9.35.53s7.45 0 9.35-.53a3.1 3.1 0 0 0 2.15-2.17A34 34 0 0 0 24 12a34 34 0 0 0-.5-5.7ZM9.55 15.65v-7.3l6.35 3.66-6.35 3.64Z" fill-rule="evenodd"/></symbol>
+    <symbol id="tiktok" viewBox="0 0 24 24"><path d="M16.25 1c.24 3.18 2.36 5.46 5.66 5.7v3.98a9.67 9.67 0 0 1-5.72-1.86v7.22a7.13 7.13 0 1 1-7.1-7.18c.47 0 .87.05 1.24.12v4.05A3.25 3.25 0 0 0 5.9 16a3.17 3.17 0 0 0 3.2 3.2 3.15 3.15 0 0 0 3.14-3.17V1Z"/></symbol>
+    <symbol id="asterisk" viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="15.8" d="M50 0v100M0 50h100M14.65 14.65l70.7 70.7m-70.7 0 70.7-70.7"/></symbol>
+    <symbol id="spark" viewBox="0 0 100 100"><path d="M50 0C54 40 60 46 100 50 60 54 54 60 50 100 46 60 40 54 0 50 40 46 46 40 50 0Z"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20M4 6.5c4.5 2.1 11.5 2.1 16 0M4 17.5c4.5-2.1 11.5-2.1 16 0"/></g></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.65" d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="magnifier" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="10.4" cy="10.4" r="7.35"/><path d="M16 16l5 5M7.4 10.4h6"/></g></symbol>
+    <symbol id="split" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3m6 0h3a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3M4 12l5-5m-5 10 5-5m-2 8 2-2"/></symbol>
+    <symbol id="knob" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8v8m6-8v8"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M5.5 4.43A1.8 1.8 0 0 1 8.18 2.9l12.2 7.55a1.8 1.8 0 0 1 0 3.1L8.18 21.1A1.8 1.8 0 0 1 5.5 19.57Z"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1.55"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.55"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.55"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.55"/></symbol>
+    <symbol id="artwork" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9.8" r="1.7"/><path d="m4 18 4-4 3.5 3L17 11l4 4"/></symbol>
+  </svg>
+  <a class="skip" href="#videos">Direkt zu den Videos</a>
+  <header class="head">
+    <div class="head-inner frame">
+      <a class="logo" href="#start" aria-label="Rafi – Startseite"><span class="rs-mark" aria-hidden="true"><img src="assets/rs.webp" width="1000" height="1080" alt=""><video muted playsinline disablepictureinpicture preload="none" src="assets/rs-stroke.mp4"></video></span></a>
+      <nav aria-label="Hauptnavigation">
+        <a class="nav-home" href="#start" aria-current="location">Start</a>
+        <a href="#videos">Videos</a>
+        <a href="#ueber-mich">Über mich</a>
+        <span class="waypoint" aria-hidden="true"></span>
+      </nav>
+      <div class="channels">
+        <a href="https://www.youtube.com/@rafi.mp4" target="_blank" rel="noopener noreferrer" aria-label="Rafi auf YouTube" title="YouTube · @rafi.mp4"><svg aria-hidden="true"><use href="#youtube"/></svg></a>
+        <a href="https://www.tiktok.com/@00_rafi_999" target="_blank" rel="noopener noreferrer" aria-label="Rafi auf TikTok" title="TikTok · @00_rafi_999"><svg aria-hidden="true"><use href="#tiktok"/></svg></a>
+      </div>
+    </div>
+    <div class="reading" aria-hidden="true"></div>
+  </header>
+  <main>
+    <section class="hero" id="start" aria-labelledby="name">
+      <div class="space" aria-hidden="true"><canvas id="dust"></canvas></div>
+      <div class="hero-inner frame">
+        <div class="intro">
+          <div class="hello">Hey, ich bin
+            <svg viewBox="0 0 40 36" fill="none" aria-hidden="true"><path d="M3 19Q5 12 11 4M11 24Q21 15 30 13M15 31Q24 29 36 31" stroke="currentColor" stroke-linecap="round" stroke-width="3.4"/></svg>
+          </div>
+          <div class="title-line">
+            <h1 id="name"><span class="sr">Rafi</span>
+              <svg viewBox="0 0 554 191" aria-hidden="true" class="wordmark">
+                <path fill-rule="evenodd" d="M1 1H86C132 1 160 24 160 65 160 92 147 111 125 121L159 190H104L70 129H51V190H1ZM51 42V89H83C100 89 109 81 109 65.5S99 42 83 42Z"/>
+                <path fill-rule="evenodd" d="M166 190 232 1H294L361 190H307L296 155H227L216 190ZM239 115H284L262 43Z"/>
+                <path d="M368 1H495V44H418V79H486V120H418V190H368Z"/>
+                <path d="M504 1H554V190H504Z"/>
+              </svg>
+            </h1>
+            <button class="burst" type="button" aria-label="Sternenregen auslösen"><svg aria-hidden="true"><use href="#asterisk"/></svg></button>
+          </div>
+          <p class="role">Mediamatiker &amp; Video Editor</p>
+          <div class="actions">
+            <a class="primary" href="https://www.youtube.com/shorts/izFI7jZpzgY" target="_blank" rel="noopener noreferrer" aria-label="Neuester Edit – Calm Down auf YouTube ansehen"><svg aria-hidden="true"><use href="#play"/></svg>Neuester Edit</a>
+            <a class="secondary" href="#videos"><svg aria-hidden="true"><use href="#grid"/></svg>Alle Videos</a>
+          </div>
+        </div>
+        <div class="art">
+          <div class="aura" aria-hidden="true"></div>
+          <canvas class="stardust" aria-hidden="true"></canvas>
+          <div class="orbit" aria-hidden="true">
+            <svg viewBox="0 0 1000 1000">
+              <defs>
+                <linearGradient id="ring" x1="0" x2=".95" y1=".5" y2="0"><stop stop-color="currentColor" stop-opacity=".65"/><stop offset=".42" stop-color="currentColor" stop-opacity=".09"/><stop offset="1" stop-color="currentColor" stop-opacity=".73"/></linearGradient>
+              </defs>
+              <ellipse cx="500" cy="500" rx="584" ry="178" stroke="url(#ring)" vector-effect="non-scaling-stroke" fill="none"/>
+              <ellipse cx="500" cy="500" rx="584" ry="178" fill="none" stroke="currentColor" stroke-width="1.8" opacity=".8" class="trail" stroke-dasharray="13 2564" stroke-linecap="round"/>
+            </svg>
+            <span class="sat sat-one"></span><span class="sat sat-two"></span>
+          </div>
+          <button id="model" type="button" aria-label="RS-Logo drehen" aria-describedby="modelhelp">
+            <img id="still" src="assets/start-0.webp" alt="" fetchpriority="high" width="1350" height="1350">
+            <canvas id="stage" aria-hidden="true"></canvas>
+            <video id="hero-ink" src="assets/rs-stroke.mp4" muted playsinline preload="metadata" disablepictureinpicture aria-hidden="true"></video>
+          </button>
+          <span class="sr" id="modelhelp">Zum Drehen ziehen, antippen oder die linke und rechte Pfeiltaste benutzen.</span>
+          <div class="constellation" role="group" aria-label="Aktuelle Videos">
+            <a class="float-clip" href="https://www.youtube.com/shorts/izFI7jZpzgY" target="_blank" rel="noopener noreferrer" aria-label="Calm Down (Murciélago) – Juice WRLD · The Punisher auf YouTube öffnen" title="Calm Down auf YouTube">
+              <span><img src="assets/edits/calm-down.avif" width="486" height="648" alt="" draggable="false"><svg aria-hidden="true"><use href="#play"/></svg></span>
+            </a>
+            <a class="float-clip" href="https://www.youtube.com/shorts/fGBxqZcesno" target="_blank" rel="noopener noreferrer" aria-label="E85 – Don Toliver · Octane auf YouTube öffnen" title="E85 auf YouTube">
+              <span><img src="assets/edits/e85.avif" width="486" height="648" alt="" draggable="false"><svg aria-hidden="true"><use href="#play"/></svg></span>
+            </a>
+            <a class="float-clip" href="https://www.tiktok.com/@00_rafi_999/video/7682514664940473622" target="_blank" rel="noopener noreferrer" aria-label="90210 – Travis Scott · Rodeo auf TikTok öffnen" title="90210 auf TikTok">
+              <span><img src="assets/edits/90210.avif" width="486" height="648" alt="" draggable="false"><svg aria-hidden="true"><use href="#play"/></svg></span>
+            </a>
+          </div>
+          <div class="glints" aria-hidden="true">
+            <svg class="glint g1"><use href="#spark"/></svg>
+            <svg class="glint g2"><use href="#spark"/></svg>
+            <svg class="glint g3"><use href="#spark"/></svg>
+            <svg class="glint g4"><use href="#spark"/></svg>
+            <svg class="glint g5"><use href="#spark"/></svg>
+          </div>
+          <div class="hint" aria-hidden="true">Dreh mich!
+            <svg viewBox="0 0 90 110" fill="none">
+              <path d="M85 105C56 100 36 78 47 64C59 51 70 82 44 79C20 76 7 42 9 8M3 23Q5 16 9 6L20 20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="footline frame">
+        <div class="location">
+          <svg aria-hidden="true"><use href="#globe"/></svg>
+          <span>Graubünden, CH</span>
+        </div>
+        <a class="scroll" href="#videos"><span class="mouse" aria-hidden="true"></span>Scrollen</a>
+        <time id="clock" aria-label="Schweizer Ortszeit"></time>
+      </div>
+    </section>
+
+    <section class="work block" id="videos" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="sect-head">
+          <h2 id="work-title">Neueste Videos<span>.</span></h2>
+          <div class="views" role="group" aria-label="Videoansicht">
+            <span class="switch-track" aria-hidden="true"></span>
+            <button aria-label="Rasteransicht" aria-pressed="true" type="button">
+              <svg aria-hidden="true"><use href="#grid"/></svg>
+            </button>
+            <button aria-label="Listenansicht" aria-pressed="false" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="2" d="M2 5h20M2 12h20M2 19h20"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="projects">
+          <article class="piece" id="calm-down">
+            <a class="watch" href="https://www.youtube.com/shorts/izFI7jZpzgY" target="_blank" rel="noopener noreferrer" aria-label="Calm Down (Murciélago) – Juice WRLD · The Punisher auf YouTube ansehen">
+              <span class="cover">
+                <img src="assets/edits/calm-down.avif" alt="" loading="lazy" decoding="async" width="486" height="648">
+                <img class="cut" src="assets/edits/calm-down-alt.avif" alt="" loading="lazy" decoding="async">
+                <span class="play" aria-hidden="true"><svg aria-hidden="true"><use href="#play"/></svg><span>YouTube</span></span>
+              </span>
+              <span class="caption">
+                <span class="piece-name">Calm Down</span>
+                <span class="discipline">Juice WRLD · The Punisher</span>
+              </span>
+            </a>
+            <div class="platforms">
+              <a href="https://www.youtube.com/shorts/izFI7jZpzgY" target="_blank" rel="noopener noreferrer" aria-label="Calm Down auf YouTube öffnen" title="YouTube"><svg aria-hidden="true"><use href="#youtube"/></svg></a>
+              <a href="https://www.tiktok.com/@00_rafi_999/video/7718768132172631318" target="_blank" rel="noopener noreferrer" aria-label="Calm Down auf TikTok öffnen" title="TikTok"><svg aria-hidden="true"><use href="#tiktok"/></svg></a>
+            </div>
+          </article>
+          <article class="piece" id="e85">
+            <a class="watch" href="https://www.youtube.com/shorts/fGBxqZcesno" target="_blank" rel="noopener noreferrer" aria-label="E85 – Don Toliver · Octane auf YouTube ansehen">
+              <span class="cover">
+                <img src="assets/edits/e85.avif" alt="" loading="lazy" decoding="async" width="486" height="648">
+                <img class="cut" src="assets/edits/e85-alt.avif" alt="" loading="lazy" decoding="async">
+                <span class="play" aria-hidden="true"><svg aria-hidden="true"><use href="#play"/></svg><span>YouTube</span></span>
+              </span>
+              <span class="caption">
+                <span class="piece-name">E85</span>
+                <span class="discipline">Don Toliver · Octane</span>
+              </span>
+            </a>
+            <div class="platforms">
+              <a href="https://www.youtube.com/shorts/fGBxqZcesno" target="_blank" rel="noopener noreferrer" aria-label="E85 auf YouTube öffnen" title="YouTube"><svg aria-hidden="true"><use href="#youtube"/></svg></a>
+              <a href="https://www.tiktok.com/@00_rafi_999/video/7713652334659833090" target="_blank" rel="noopener noreferrer" aria-label="E85 auf TikTok öffnen" title="TikTok"><svg aria-hidden="true"><use href="#tiktok"/></svg></a>
+            </div>
+          </article>
+          <article class="piece" id="90210">
+            <a class="watch" href="https://www.tiktok.com/@00_rafi_999/video/7682514664940473622" target="_blank" rel="noopener noreferrer" aria-label="90210 – Travis Scott · Rodeo auf TikTok ansehen">
+              <span class="cover">
+                <img src="assets/edits/90210.avif" alt="" loading="lazy" decoding="async" width="486" height="648">
+
+                <span class="play" aria-hidden="true"><svg aria-hidden="true"><use href="#play"/></svg><span>TikTok</span></span>
+              </span>
+              <span class="caption">
+                <span class="piece-name">90210</span>
+                <span class="discipline">Travis Scott · Rodeo</span>
+              </span>
+            </a>
+            <div class="platforms">
+              <a href="https://www.tiktok.com/@00_rafi_999/video/7682514664940473622" target="_blank" rel="noopener noreferrer" aria-label="90210 auf TikTok öffnen" title="TikTok"><svg aria-hidden="true"><use href="#tiktok"/></svg></a>
+            </div>
+          </article>
+          <article class="piece" id="svj">
+            <a class="watch" href="https://www.youtube.com/shorts/kjnJLevFUdE" target="_blank" rel="noopener noreferrer" aria-label="Aventador SVJ – Lamborghini auf YouTube ansehen">
+              <span class="cover">
+                <img src="assets/edits/svj.avif" alt="" loading="lazy" decoding="async" width="720" height="720">
+                <img class="cut" src="assets/edits/svj-alt.avif" alt="" loading="lazy" decoding="async">
+                <span class="play" aria-hidden="true"><svg aria-hidden="true"><use href="#play"/></svg><span>YouTube</span></span>
+              </span>
+              <span class="caption">
+                <span class="piece-name">Aventador SVJ</span>
+                <span class="discipline">Lamborghini</span>
+              </span>
+            </a>
+            <div class="platforms">
+              <a href="https://www.youtube.com/shorts/kjnJLevFUdE" target="_blank" rel="noopener noreferrer" aria-label="Aventador SVJ auf YouTube öffnen" title="YouTube"><svg aria-hidden="true"><use href="#youtube"/></svg></a>
+              <a href="https://www.tiktok.com/@00_rafi_999/video/7679364356789914902" target="_blank" rel="noopener noreferrer" aria-label="Aventador SVJ auf TikTok öffnen" title="TikTok"><svg aria-hidden="true"><use href="#tiktok"/></svg></a>
+            </div>
+          </article>
+          <article class="piece" id="rate">
+            <a class="watch" href="https://www.youtube.com/shorts/NXQ9VyqS01s" target="_blank" rel="noopener noreferrer" aria-label="M*rder Rate – Juice WRLD auf YouTube ansehen">
+              <span class="cover">
+                <img src="assets/edits/rate.avif" alt="" loading="lazy" decoding="async" width="720" height="720">
+                <img class="cut" src="assets/edits/rate-alt.avif" alt="" loading="lazy" decoding="async">
+                <span class="play" aria-hidden="true"><svg aria-hidden="true"><use href="#play"/></svg><span>YouTube</span></span>
+              </span>
+              <span class="caption">
+                <span class="piece-name">M*rder Rate</span>
+                <span class="discipline">Juice WRLD</span>
+              </span>
+            </a>
+            <div class="platforms">
+              <a href="https://www.youtube.com/shorts/NXQ9VyqS01s" target="_blank" rel="noopener noreferrer" aria-label="M*rder Rate auf YouTube öffnen" title="YouTube"><svg aria-hidden="true"><use href="#youtube"/></svg></a>
+              <a href="https://www.tiktok.com/@00_rafi_999/video/7674680663978691862" target="_blank" rel="noopener noreferrer" aria-label="M*rder Rate auf TikTok öffnen" title="TikTok"><svg aria-hidden="true"><use href="#tiktok"/></svg></a>
+            </div>
+          </article>
+          <article class="piece" id="765lt">
+            <a class="watch" href="https://www.youtube.com/shorts/V0iUQ8hdDYs" target="_blank" rel="noopener noreferrer" aria-label="765LT – McLaren auf YouTube ansehen">
+              <span class="cover">
+                <img src="assets/edits/765lt.avif" alt="" loading="lazy" decoding="async" width="720" height="720">
+                <img class="cut" src="assets/edits/765lt-alt.avif" alt="" loading="lazy" decoding="async">
+                <span class="play" aria-hidden="true"><svg aria-hidden="true"><use href="#play"/></svg><span>YouTube</span></span>
+              </span>
+              <span class="caption">
+                <span class="piece-name">765LT</span>
+                <span class="discipline">McLaren</span>
+              </span>
+            </a>
+            <div class="platforms">
+              <a href="https://www.youtube.com/shorts/V0iUQ8hdDYs" target="_blank" rel="noopener noreferrer" aria-label="765LT auf YouTube öffnen" title="YouTube"><svg aria-hidden="true"><use href="#youtube"/></svg></a>
+              <a href="https://www.tiktok.com/@00_rafi_999/video/7674568273148644630" target="_blank" rel="noopener noreferrer" aria-label="765LT auf TikTok öffnen" title="TikTok"><svg aria-hidden="true"><use href="#tiktok"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about block" id="ueber-mich" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <div class="bio">
+          <h2 id="about-title">Über mich<span>.</span></h2>
+          <p>Ich bin <strong>Raphael Schmid</strong>, kurz Rafi. Ich komme aus Graubünden und mache eine Ausbildung zum Mediamatiker.</p>
+          <p>Ich schneide Szenen aus Filmen, Musikvideos und Games auf den Beat. Mal ist es der Punisher zu Juice WRLD, mal ein McLaren 765LT.</p>
+          <div class="handles">
+            <a href="https://www.youtube.com/@rafi.mp4" target="_blank" rel="noopener noreferrer" aria-label="YouTube – @rafi.mp4"><svg aria-hidden="true"><use href="#youtube"/></svg>@rafi.mp4</a>
+            <a href="https://www.tiktok.com/@00_rafi_999" target="_blank" rel="noopener noreferrer" aria-label="TikTok – @00_rafi_999"><svg aria-hidden="true"><use href="#tiktok"/></svg>@00_rafi_999</a>
+          </div>
+          <button class="open-drawings" type="button" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#artwork"/></svg>Meine Zeichnungen</button>
+        </div>
+        <div class="signature">
+          <span class="rs-mark" aria-hidden="true"><img src="assets/rs.webp" width="1000" height="1080" alt=""><video muted playsinline disablepictureinpicture preload="none" src="assets/rs-stroke.mp4"></video></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="frame footer-inner">
+      <a class="logo" href="#start" aria-label="Rafi – Startseite"><span class="rs-mark" aria-hidden="true"><img src="assets/rs.webp" width="1000" height="1080" alt=""><video muted playsinline disablepictureinpicture preload="none" src="assets/rs-stroke.mp4"></video></span></a>
+      <span>© <span id="year">2026</span> Raphael Schmid</span>
+      <a href="#start" class="to-top">Nach oben</a>
+    </div>
+  </footer>
+  <dialog id="detail" aria-labelledby="project-title">
+    <div class="viewer">
+      <div class="viewer-top">
+        <span class="rs-mark" aria-hidden="true"><img src="assets/rs.webp" width="1000" height="1080" alt=""><video muted playsinline disablepictureinpicture preload="none" src="assets/rs-stroke.mp4"></video></span>
+        <h3 id="project-title" aria-live="polite"></h3>
+        <div class="viewer-tools">
+          <button type="button" class="contours" title="Konturen vergleichen" aria-label="Konturen vergleichen" aria-pressed="false"><svg aria-hidden="true"><use href="#split"/></svg><span>Konturen</span></button>
+          <button type="button" class="zoom" aria-pressed="false" aria-label="Zeichnung vergrössern"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#magnifier"/><path class="zoom-plus" d="M10.4 7.4v6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button>
+          <button type="button" class="close" aria-label="Galerie schliessen" autofocus><svg aria-hidden="true"><use href="#plus"/></svg></button>
+        </div>
+      </div>
+      <div class="canvas-wrap">
+        <div class="print">
+          <img id="drawing" alt="" draggable="false">
+          <canvas class="ink" aria-hidden="true"></canvas>
+        </div>
+        <div class="splitter" hidden>
+          <span class="divide"><svg aria-hidden="true"><use href="#knob"/></svg></span>
+          <input type="range" aria-label="Anteil der Konturen" min="0" max="100" step=".1" value="50">
+        </div>
+        <div class="compare-labels" hidden><span>Konturen</span><span>Original</span></div>
+      </div>
+      <div class="thumbnails" role="group" aria-label="Zeichnung wählen"></div>
+    </div>
+  </dialog>
+</body>
+</html>
